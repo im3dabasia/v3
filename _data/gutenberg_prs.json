@@ -4,8 +4,8 @@
   "search_url": "https://github.com/WordPress/gutenberg/pulls?q=is%3Apr+author%3Aim3dabasia",
   "total": 264,
   "merged": 156,
-  "open": 50,
-  "closed": 58,
+  "open": 49,
+  "closed": 59,
   "types": [
     {
       "name": "Enhancement",
@@ -347,6 +347,44 @@
     }
   ],
   "prs": [
+    {
+      "number": 80950,
+      "title": "Table of Contents: Show a placeholder in templates that don't render a single post",
+      "url": "https://github.com/WordPress/gutenberg/pull/80950",
+      "state": "closed",
+      "created_at": "2026-07-30T11:30:25Z",
+      "dated_at": "2026-12-01T16:30:14Z",
+      "labels": [
+        {
+          "group": "Type",
+          "name": "Bug",
+          "full": "[Type] Bug",
+          "color": "#d93f0b",
+          "rgb": "217 63 11",
+          "text": "#d93f0b",
+          "text_night": "#df5c30"
+        },
+        {
+          "group": "Package",
+          "name": "Block library",
+          "full": "[Package] Block library",
+          "color": "#ed2572",
+          "rgb": "237 37 114",
+          "text": "#da2269",
+          "text_night": "#f04688"
+        },
+        {
+          "group": "Block",
+          "name": "Table of contents (experimental)",
+          "full": "[Block] Table of contents (experimental)",
+          "color": "#6767e5",
+          "rgb": "103 103 229",
+          "text": "#6767e5",
+          "text_night": "#7e7ee9"
+        }
+      ],
+      "comments": 1
+    },
     {
       "number": 87395,
       "title": "DataForm: Fix the header summary of a card that can't be collapsed",
@@ -692,7 +730,7 @@
           "text_night": "#29ed9a"
         }
       ],
-      "comments": 9
+      "comments": 10
     },
     {
       "number": 82247,
@@ -5139,44 +5177,6 @@
         }
       ],
       "comments": 7
-    },
-    {
-      "number": 80950,
-      "title": "Table of Contents: Show a placeholder in templates that don't render a single post",
-      "url": "https://github.com/WordPress/gutenberg/pull/80950",
-      "state": "open",
-      "created_at": "2026-07-30T11:30:25Z",
-      "dated_at": "2026-07-30T11:30:25Z",
-      "labels": [
-        {
-          "group": "Type",
-          "name": "Bug",
-          "full": "[Type] Bug",
-          "color": "#d93f0b",
-          "rgb": "217 63 11",
-          "text": "#d93f0b",
-          "text_night": "#df5c30"
-        },
-        {
-          "group": "Package",
-          "name": "Block library",
-          "full": "[Package] Block library",
-          "color": "#ed2572",
-          "rgb": "237 37 114",
-          "text": "#da2269",
-          "text_night": "#f04688"
-        },
-        {
-          "group": "Block",
-          "name": "Table of contents (experimental)",
-          "full": "[Block] Table of contents (experimental)",
-          "color": "#6767e5",
-          "rgb": "103 103 229",
-          "text": "#6767e5",
-          "text_night": "#7e7ee9"
-        }
-      ],
-      "comments": 0
     },
     {
       "number": 80821,
