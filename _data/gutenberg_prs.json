@@ -4,8 +4,8 @@
   "search_url": "https://github.com/WordPress/gutenberg/pulls?q=is%3Apr+author%3Aim3dabasia",
   "total": 264,
   "merged": 156,
-  "open": 49,
-  "closed": 59,
+  "open": 42,
+  "closed": 66,
   "types": [
     {
       "name": "Enhancement",
@@ -347,6 +347,236 @@
     }
   ],
   "prs": [
+    {
+      "number": 69223,
+      "title": "ColorPicker: Add component test for Copy button with clipboard mocking",
+      "url": "https://github.com/WordPress/gutenberg/pull/69223",
+      "state": "closed",
+      "created_at": "2025-02-17T17:07:22Z",
+      "dated_at": "2026-12-03T02:53:38Z",
+      "labels": [
+        {
+          "group": "Type",
+          "name": "Code Quality",
+          "full": "[Type] Code Quality",
+          "color": "#e5e04b",
+          "rgb": "229 224 75",
+          "text": "#767326",
+          "text_night": "#e5e04b"
+        },
+        {
+          "group": "Package",
+          "name": "Components",
+          "full": "[Package] Components",
+          "color": "#ed2572",
+          "rgb": "237 37 114",
+          "text": "#da2269",
+          "text_night": "#f04688"
+        }
+      ],
+      "comments": 10
+    },
+    {
+      "number": 69870,
+      "title": "CustomSelectControlV2: Make disabled cursor style consistent",
+      "url": "https://github.com/WordPress/gutenberg/pull/69870",
+      "state": "closed",
+      "created_at": "2025-04-09T17:05:54Z",
+      "dated_at": "2026-12-02T21:23:26Z",
+      "labels": [
+        {
+          "group": "Type",
+          "name": "Enhancement",
+          "full": "[Type] Enhancement",
+          "color": "#fef2c0",
+          "rgb": "254 242 192",
+          "text": "#78725b",
+          "text_night": "#fef2c0"
+        },
+        {
+          "group": null,
+          "name": "Needs Design Feedback",
+          "full": "Needs Design Feedback",
+          "color": "#0e8a16",
+          "rgb": "14 138 22",
+          "text": "#0e8a16",
+          "text_night": "#339c3a"
+        },
+        {
+          "group": "Package",
+          "name": "Components",
+          "full": "[Package] Components",
+          "color": "#ed2572",
+          "rgb": "237 37 114",
+          "text": "#da2269",
+          "text_night": "#f04688"
+        },
+        {
+          "group": null,
+          "name": "Needs Accessibility Feedback",
+          "full": "Needs Accessibility Feedback",
+          "color": "#ffbcbd",
+          "rgb": "255 188 189",
+          "text": "#8e6969",
+          "text_night": "#ffbcbd"
+        }
+      ],
+      "comments": 3
+    },
+    {
+      "number": 68441,
+      "title": "Navigation: Surface the associated Menu name in the List View tab",
+      "url": "https://github.com/WordPress/gutenberg/pull/68441",
+      "state": "closed",
+      "created_at": "2025-01-01T05:23:50Z",
+      "dated_at": "2026-12-02T19:59:40Z",
+      "labels": [
+        {
+          "group": "Type",
+          "name": "Enhancement",
+          "full": "[Type] Enhancement",
+          "color": "#fef2c0",
+          "rgb": "254 242 192",
+          "text": "#78725b",
+          "text_night": "#fef2c0"
+        },
+        {
+          "group": "Block",
+          "name": "Navigation",
+          "full": "[Block] Navigation",
+          "color": "#6767e5",
+          "rgb": "103 103 229",
+          "text": "#6767e5",
+          "text_night": "#7e7ee9"
+        }
+      ],
+      "comments": 5
+    },
+    {
+      "number": 68702,
+      "title": "StoryBook: Add story for BlockSettingsMenu",
+      "url": "https://github.com/WordPress/gutenberg/pull/68702",
+      "state": "closed",
+      "created_at": "2025-01-16T07:25:46Z",
+      "dated_at": "2026-12-02T17:07:33Z",
+      "labels": [
+        {
+          "group": "Type",
+          "name": "Developer Documentation",
+          "full": "[Type] Developer Documentation",
+          "color": "#bfd4f2",
+          "rgb": "191 212 242",
+          "text": "#6b7687",
+          "text_night": "#bfd4f2"
+        },
+        {
+          "group": null,
+          "name": "Storybook",
+          "full": "Storybook",
+          "color": "#81e2c7",
+          "rgb": "129 226 199",
+          "text": "#487e6f",
+          "text_night": "#81e2c7"
+        }
+      ],
+      "comments": 3
+    },
+    {
+      "number": 68675,
+      "title": "StoryBook: Add story for `ColorGradientControl`",
+      "url": "https://github.com/WordPress/gutenberg/pull/68675",
+      "state": "closed",
+      "created_at": "2025-01-15T06:44:34Z",
+      "dated_at": "2026-12-02T17:07:20Z",
+      "labels": [
+        {
+          "group": "Type",
+          "name": "Developer Documentation",
+          "full": "[Type] Developer Documentation",
+          "color": "#bfd4f2",
+          "rgb": "191 212 242",
+          "text": "#6b7687",
+          "text_night": "#bfd4f2"
+        },
+        {
+          "group": null,
+          "name": "Storybook",
+          "full": "Storybook",
+          "color": "#81e2c7",
+          "rgb": "129 226 199",
+          "text": "#487e6f",
+          "text_night": "#81e2c7"
+        }
+      ],
+      "comments": 4
+    },
+    {
+      "number": 67227,
+      "title": "Add Storybook story for BlockFullHeightAlignmentControl",
+      "url": "https://github.com/WordPress/gutenberg/pull/67227",
+      "state": "closed",
+      "created_at": "2024-11-22T09:58:00Z",
+      "dated_at": "2026-12-02T17:05:06Z",
+      "labels": [
+        {
+          "group": "Type",
+          "name": "Developer Documentation",
+          "full": "[Type] Developer Documentation",
+          "color": "#bfd4f2",
+          "rgb": "191 212 242",
+          "text": "#6b7687",
+          "text_night": "#bfd4f2"
+        },
+        {
+          "group": null,
+          "name": "First-time Contributor",
+          "full": "First-time Contributor",
+          "color": "#a0f762",
+          "rgb": "160 247 98",
+          "text": "#527f32",
+          "text_night": "#a0f762"
+        },
+        {
+          "group": null,
+          "name": "Storybook",
+          "full": "Storybook",
+          "color": "#81e2c7",
+          "rgb": "129 226 199",
+          "text": "#487e6f",
+          "text_night": "#81e2c7"
+        }
+      ],
+      "comments": 4
+    },
+    {
+      "number": 68676,
+      "title": "StoryBook: Add story for `ObserveTyping`",
+      "url": "https://github.com/WordPress/gutenberg/pull/68676",
+      "state": "closed",
+      "created_at": "2025-01-15T07:24:11Z",
+      "dated_at": "2026-12-02T16:36:05Z",
+      "labels": [
+        {
+          "group": "Type",
+          "name": "Developer Documentation",
+          "full": "[Type] Developer Documentation",
+          "color": "#bfd4f2",
+          "rgb": "191 212 242",
+          "text": "#6b7687",
+          "text_night": "#bfd4f2"
+        },
+        {
+          "group": null,
+          "name": "Storybook",
+          "full": "Storybook",
+          "color": "#81e2c7",
+          "rgb": "129 226 199",
+          "text": "#487e6f",
+          "text_night": "#81e2c7"
+        }
+      ],
+      "comments": 2
+    },
     {
       "number": 80950,
       "title": "Table of Contents: Show a placeholder in templates that don't render a single post",
@@ -2239,7 +2469,7 @@
           "text_night": "#7e7ee9"
         }
       ],
-      "comments": 7
+      "comments": 8
     },
     {
       "number": 84602,
@@ -2277,7 +2507,7 @@
           "text_night": "#7e7ee9"
         }
       ],
-      "comments": 6
+      "comments": 7
     },
     {
       "number": 84594,
@@ -7502,53 +7732,6 @@
       "comments": 5
     },
     {
-      "number": 69870,
-      "title": "CustomSelectControlV2: Make disabled cursor style consistent",
-      "url": "https://github.com/WordPress/gutenberg/pull/69870",
-      "state": "open",
-      "created_at": "2025-04-09T17:05:54Z",
-      "dated_at": "2025-04-09T17:05:54Z",
-      "labels": [
-        {
-          "group": "Type",
-          "name": "Enhancement",
-          "full": "[Type] Enhancement",
-          "color": "#fef2c0",
-          "rgb": "254 242 192",
-          "text": "#78725b",
-          "text_night": "#fef2c0"
-        },
-        {
-          "group": null,
-          "name": "Needs Design Feedback",
-          "full": "Needs Design Feedback",
-          "color": "#0e8a16",
-          "rgb": "14 138 22",
-          "text": "#0e8a16",
-          "text_night": "#339c3a"
-        },
-        {
-          "group": "Package",
-          "name": "Components",
-          "full": "[Package] Components",
-          "color": "#ed2572",
-          "rgb": "237 37 114",
-          "text": "#da2269",
-          "text_night": "#f04688"
-        },
-        {
-          "group": null,
-          "name": "Needs Accessibility Feedback",
-          "full": "Needs Accessibility Feedback",
-          "color": "#ffbcbd",
-          "rgb": "255 188 189",
-          "text": "#8e6969",
-          "text_night": "#ffbcbd"
-        }
-      ],
-      "comments": 2
-    },
-    {
       "number": 69816,
       "title": "Remove `@shopify/web-worker` Dependency from `packages/upload-media`",
       "url": "https://github.com/WordPress/gutenberg/pull/69816",
@@ -8220,35 +8403,6 @@
       "comments": 4
     },
     {
-      "number": 69223,
-      "title": "ColorPicker: Add component test for Copy button with clipboard mocking",
-      "url": "https://github.com/WordPress/gutenberg/pull/69223",
-      "state": "open",
-      "created_at": "2025-02-17T17:07:22Z",
-      "dated_at": "2025-02-17T17:07:22Z",
-      "labels": [
-        {
-          "group": "Type",
-          "name": "Code Quality",
-          "full": "[Type] Code Quality",
-          "color": "#e5e04b",
-          "rgb": "229 224 75",
-          "text": "#767326",
-          "text_night": "#e5e04b"
-        },
-        {
-          "group": "Package",
-          "name": "Components",
-          "full": "[Package] Components",
-          "color": "#ed2572",
-          "rgb": "237 37 114",
-          "text": "#da2269",
-          "text_night": "#f04688"
-        }
-      ],
-      "comments": 9
-    },
-    {
       "number": 69188,
       "title": "Audio: Show notice when inserting a non-audio URL in the `Audio` block",
       "url": "https://github.com/WordPress/gutenberg/pull/69188",
@@ -8501,35 +8655,6 @@
       "comments": 1
     },
     {
-      "number": 68702,
-      "title": "StoryBook: Add story for BlockSettingsMenu",
-      "url": "https://github.com/WordPress/gutenberg/pull/68702",
-      "state": "open",
-      "created_at": "2025-01-16T07:25:46Z",
-      "dated_at": "2025-01-16T07:25:46Z",
-      "labels": [
-        {
-          "group": "Type",
-          "name": "Developer Documentation",
-          "full": "[Type] Developer Documentation",
-          "color": "#bfd4f2",
-          "rgb": "191 212 242",
-          "text": "#6b7687",
-          "text_night": "#bfd4f2"
-        },
-        {
-          "group": null,
-          "name": "Storybook",
-          "full": "Storybook",
-          "color": "#81e2c7",
-          "rgb": "129 226 199",
-          "text": "#487e6f",
-          "text_night": "#81e2c7"
-        }
-      ],
-      "comments": 2
-    },
-    {
       "number": 68423,
       "title": "Nux: Standardize reduced motion handling using media queries",
       "url": "https://github.com/WordPress/gutenberg/pull/68423",
@@ -8557,64 +8682,6 @@
         }
       ],
       "comments": 4
-    },
-    {
-      "number": 68676,
-      "title": "StoryBook: Add story for `ObserveTyping`",
-      "url": "https://github.com/WordPress/gutenberg/pull/68676",
-      "state": "open",
-      "created_at": "2025-01-15T07:24:11Z",
-      "dated_at": "2025-01-15T07:24:11Z",
-      "labels": [
-        {
-          "group": "Type",
-          "name": "Developer Documentation",
-          "full": "[Type] Developer Documentation",
-          "color": "#bfd4f2",
-          "rgb": "191 212 242",
-          "text": "#6b7687",
-          "text_night": "#bfd4f2"
-        },
-        {
-          "group": null,
-          "name": "Storybook",
-          "full": "Storybook",
-          "color": "#81e2c7",
-          "rgb": "129 226 199",
-          "text": "#487e6f",
-          "text_night": "#81e2c7"
-        }
-      ],
-      "comments": 1
-    },
-    {
-      "number": 68675,
-      "title": "StoryBook: Add story for `ColorGradientControl`",
-      "url": "https://github.com/WordPress/gutenberg/pull/68675",
-      "state": "open",
-      "created_at": "2025-01-15T06:44:34Z",
-      "dated_at": "2025-01-15T06:44:34Z",
-      "labels": [
-        {
-          "group": "Type",
-          "name": "Developer Documentation",
-          "full": "[Type] Developer Documentation",
-          "color": "#bfd4f2",
-          "rgb": "191 212 242",
-          "text": "#6b7687",
-          "text_night": "#bfd4f2"
-        },
-        {
-          "group": null,
-          "name": "Storybook",
-          "full": "Storybook",
-          "color": "#81e2c7",
-          "rgb": "129 226 199",
-          "text": "#487e6f",
-          "text_night": "#81e2c7"
-        }
-      ],
-      "comments": 3
     },
     {
       "number": 68426,
@@ -9017,35 +9084,6 @@
         }
       ],
       "comments": 2
-    },
-    {
-      "number": 68441,
-      "title": "Navigation: Surface the associated Menu name in the List View tab",
-      "url": "https://github.com/WordPress/gutenberg/pull/68441",
-      "state": "open",
-      "created_at": "2025-01-01T05:23:50Z",
-      "dated_at": "2025-01-01T05:23:50Z",
-      "labels": [
-        {
-          "group": "Type",
-          "name": "Enhancement",
-          "full": "[Type] Enhancement",
-          "color": "#fef2c0",
-          "rgb": "254 242 192",
-          "text": "#78725b",
-          "text_night": "#fef2c0"
-        },
-        {
-          "group": "Block",
-          "name": "Navigation",
-          "full": "[Block] Navigation",
-          "color": "#6767e5",
-          "rgb": "103 103 229",
-          "text": "#6767e5",
-          "text_night": "#7e7ee9"
-        }
-      ],
-      "comments": 4
     },
     {
       "number": 68349,
@@ -9645,44 +9683,6 @@
         }
       ],
       "comments": 4
-    },
-    {
-      "number": 67227,
-      "title": "Add Storybook story for BlockFullHeightAlignmentControl",
-      "url": "https://github.com/WordPress/gutenberg/pull/67227",
-      "state": "open",
-      "created_at": "2024-11-22T09:58:00Z",
-      "dated_at": "2024-11-22T09:58:00Z",
-      "labels": [
-        {
-          "group": "Type",
-          "name": "Developer Documentation",
-          "full": "[Type] Developer Documentation",
-          "color": "#bfd4f2",
-          "rgb": "191 212 242",
-          "text": "#6b7687",
-          "text_night": "#bfd4f2"
-        },
-        {
-          "group": null,
-          "name": "First-time Contributor",
-          "full": "First-time Contributor",
-          "color": "#a0f762",
-          "rgb": "160 247 98",
-          "text": "#527f32",
-          "text_night": "#a0f762"
-        },
-        {
-          "group": null,
-          "name": "Storybook",
-          "full": "Storybook",
-          "color": "#81e2c7",
-          "rgb": "129 226 199",
-          "text": "#487e6f",
-          "text_night": "#81e2c7"
-        }
-      ],
-      "comments": 3
     },
     {
       "number": 66907,
