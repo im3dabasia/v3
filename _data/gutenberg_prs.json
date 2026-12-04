@@ -3,9 +3,9 @@
   "author": "im3dabasia",
   "search_url": "https://github.com/WordPress/gutenberg/pulls?q=is%3Apr+author%3Aim3dabasia",
   "total": 264,
-  "merged": 156,
-  "open": 42,
-  "closed": 66,
+  "merged": 159,
+  "open": 37,
+  "closed": 68,
   "types": [
     {
       "name": "Enhancement",
@@ -347,6 +347,178 @@
     }
   ],
   "prs": [
+    {
+      "number": 79344,
+      "title": "feat: Update the build blocks manifest to exclude experimental blocks in build ",
+      "url": "https://github.com/WordPress/gutenberg/pull/79344",
+      "state": "closed",
+      "created_at": "2026-06-19T09:13:03Z",
+      "dated_at": "2026-12-03T23:42:08Z",
+      "labels": [
+        {
+          "group": "Type",
+          "name": "Build Tooling",
+          "full": "[Type] Build Tooling",
+          "color": "#111111",
+          "rgb": "17 17 17",
+          "text": "#111111",
+          "text_night": "#858585"
+        }
+      ],
+      "comments": 5
+    },
+    {
+      "number": 75861,
+      "title": "Editor: Fix Revisions field/button visibility on first edit in the post editor",
+      "url": "https://github.com/WordPress/gutenberg/pull/75861",
+      "state": "closed",
+      "created_at": "2026-02-24T11:31:09Z",
+      "dated_at": "2026-12-03T20:54:21Z",
+      "labels": [
+        {
+          "group": "Type",
+          "name": "Bug",
+          "full": "[Type] Bug",
+          "color": "#d93f0b",
+          "rgb": "217 63 11",
+          "text": "#d93f0b",
+          "text_night": "#df5c30"
+        },
+        {
+          "group": "Package",
+          "name": "Editor",
+          "full": "[Package] Editor",
+          "color": "#ed2572",
+          "rgb": "237 37 114",
+          "text": "#da2269",
+          "text_night": "#f04688"
+        },
+        {
+          "group": "Feature",
+          "name": "History",
+          "full": "[Feature] History",
+          "color": "#fbca04",
+          "rgb": "251 202 4",
+          "text": "#8c7102",
+          "text_night": "#fbca04"
+        }
+      ],
+      "comments": 3
+    },
+    {
+      "number": 84608,
+      "title": "File Block: Add a Media section and a setup-state toolbar option",
+      "url": "https://github.com/WordPress/gutenberg/pull/84608",
+      "state": "merged",
+      "created_at": "2026-10-13T08:32:46Z",
+      "dated_at": "2026-12-03T11:44:08Z",
+      "labels": [
+        {
+          "group": "Type",
+          "name": "Enhancement",
+          "full": "[Type] Enhancement",
+          "color": "#fef2c0",
+          "rgb": "254 242 192",
+          "text": "#78725b",
+          "text_night": "#fef2c0"
+        },
+        {
+          "group": "Package",
+          "name": "Block library",
+          "full": "[Package] Block library",
+          "color": "#ed2572",
+          "rgb": "237 37 114",
+          "text": "#da2269",
+          "text_night": "#f04688"
+        },
+        {
+          "group": "Block",
+          "name": "File",
+          "full": "[Block] File",
+          "color": "#6767e5",
+          "rgb": "103 103 229",
+          "text": "#6767e5",
+          "text_night": "#7e7ee9"
+        }
+      ],
+      "comments": 10
+    },
+    {
+      "number": 84602,
+      "title": "Video Block: Add a Media section and a setup-state toolbar option",
+      "url": "https://github.com/WordPress/gutenberg/pull/84602",
+      "state": "merged",
+      "created_at": "2026-10-13T07:40:49Z",
+      "dated_at": "2026-12-03T10:35:20Z",
+      "labels": [
+        {
+          "group": "Type",
+          "name": "Enhancement",
+          "full": "[Type] Enhancement",
+          "color": "#fef2c0",
+          "rgb": "254 242 192",
+          "text": "#78725b",
+          "text_night": "#fef2c0"
+        },
+        {
+          "group": "Package",
+          "name": "Block library",
+          "full": "[Package] Block library",
+          "color": "#ed2572",
+          "rgb": "237 37 114",
+          "text": "#da2269",
+          "text_night": "#f04688"
+        },
+        {
+          "group": "Block",
+          "name": "Video",
+          "full": "[Block] Video",
+          "color": "#6767e5",
+          "rgb": "103 103 229",
+          "text": "#6767e5",
+          "text_night": "#7e7ee9"
+        }
+      ],
+      "comments": 8
+    },
+    {
+      "number": 84605,
+      "title": "Audio Block: Add a Media section and a setup-state toolbar option",
+      "url": "https://github.com/WordPress/gutenberg/pull/84605",
+      "state": "merged",
+      "created_at": "2026-10-13T08:10:51Z",
+      "dated_at": "2026-12-03T10:34:02Z",
+      "labels": [
+        {
+          "group": "Type",
+          "name": "Enhancement",
+          "full": "[Type] Enhancement",
+          "color": "#fef2c0",
+          "rgb": "254 242 192",
+          "text": "#78725b",
+          "text_night": "#fef2c0"
+        },
+        {
+          "group": "Package",
+          "name": "Block library",
+          "full": "[Package] Block library",
+          "color": "#ed2572",
+          "rgb": "237 37 114",
+          "text": "#da2269",
+          "text_night": "#f04688"
+        },
+        {
+          "group": "Block",
+          "name": "Audio",
+          "full": "[Block] Audio",
+          "color": "#6767e5",
+          "rgb": "103 103 229",
+          "text": "#6767e5",
+          "text_night": "#7e7ee9"
+        }
+      ],
+      "comments": 8
+    },
     {
       "number": 69223,
       "title": "ColorPicker: Add component test for Copy button with clipboard mocking",
@@ -801,7 +973,7 @@
           "text_night": "#f04688"
         }
       ],
-      "comments": 4
+      "comments": 6
     },
     {
       "number": 87390,
@@ -2394,120 +2566,6 @@
         }
       ],
       "comments": 5
-    },
-    {
-      "number": 84608,
-      "title": "File Block: Add a Media section and a setup-state toolbar option",
-      "url": "https://github.com/WordPress/gutenberg/pull/84608",
-      "state": "open",
-      "created_at": "2026-10-13T08:32:46Z",
-      "dated_at": "2026-10-13T08:32:46Z",
-      "labels": [
-        {
-          "group": "Type",
-          "name": "Enhancement",
-          "full": "[Type] Enhancement",
-          "color": "#fef2c0",
-          "rgb": "254 242 192",
-          "text": "#78725b",
-          "text_night": "#fef2c0"
-        },
-        {
-          "group": "Package",
-          "name": "Block library",
-          "full": "[Package] Block library",
-          "color": "#ed2572",
-          "rgb": "237 37 114",
-          "text": "#da2269",
-          "text_night": "#f04688"
-        },
-        {
-          "group": "Block",
-          "name": "File",
-          "full": "[Block] File",
-          "color": "#6767e5",
-          "rgb": "103 103 229",
-          "text": "#6767e5",
-          "text_night": "#7e7ee9"
-        }
-      ],
-      "comments": 6
-    },
-    {
-      "number": 84605,
-      "title": "Audio Block: Add a Media section and a setup-state toolbar option",
-      "url": "https://github.com/WordPress/gutenberg/pull/84605",
-      "state": "open",
-      "created_at": "2026-10-13T08:10:51Z",
-      "dated_at": "2026-10-13T08:10:51Z",
-      "labels": [
-        {
-          "group": "Type",
-          "name": "Enhancement",
-          "full": "[Type] Enhancement",
-          "color": "#fef2c0",
-          "rgb": "254 242 192",
-          "text": "#78725b",
-          "text_night": "#fef2c0"
-        },
-        {
-          "group": "Package",
-          "name": "Block library",
-          "full": "[Package] Block library",
-          "color": "#ed2572",
-          "rgb": "237 37 114",
-          "text": "#da2269",
-          "text_night": "#f04688"
-        },
-        {
-          "group": "Block",
-          "name": "Audio",
-          "full": "[Block] Audio",
-          "color": "#6767e5",
-          "rgb": "103 103 229",
-          "text": "#6767e5",
-          "text_night": "#7e7ee9"
-        }
-      ],
-      "comments": 8
-    },
-    {
-      "number": 84602,
-      "title": "Video Block: Add a Media section and a setup-state toolbar option",
-      "url": "https://github.com/WordPress/gutenberg/pull/84602",
-      "state": "open",
-      "created_at": "2026-10-13T07:40:49Z",
-      "dated_at": "2026-10-13T07:40:49Z",
-      "labels": [
-        {
-          "group": "Type",
-          "name": "Enhancement",
-          "full": "[Type] Enhancement",
-          "color": "#fef2c0",
-          "rgb": "254 242 192",
-          "text": "#78725b",
-          "text_night": "#fef2c0"
-        },
-        {
-          "group": "Package",
-          "name": "Block library",
-          "full": "[Package] Block library",
-          "color": "#ed2572",
-          "rgb": "237 37 114",
-          "text": "#da2269",
-          "text_night": "#f04688"
-        },
-        {
-          "group": "Block",
-          "name": "Video",
-          "full": "[Block] Video",
-          "color": "#6767e5",
-          "rgb": "103 103 229",
-          "text": "#6767e5",
-          "text_night": "#7e7ee9"
-        }
-      ],
-      "comments": 7
     },
     {
       "number": 84594,
@@ -5813,26 +5871,6 @@
       "comments": 10
     },
     {
-      "number": 79344,
-      "title": "feat: Update the build blocks manifest to exclude experimental blocks in build ",
-      "url": "https://github.com/WordPress/gutenberg/pull/79344",
-      "state": "open",
-      "created_at": "2026-06-19T09:13:03Z",
-      "dated_at": "2026-06-19T09:13:03Z",
-      "labels": [
-        {
-          "group": "Type",
-          "name": "Build Tooling",
-          "full": "[Type] Build Tooling",
-          "color": "#111111",
-          "rgb": "17 17 17",
-          "text": "#111111",
-          "text_night": "#858585"
-        }
-      ],
-      "comments": 4
-    },
-    {
       "number": 77829,
       "title": "Testing: Remove condition from 'autosave' e2e test",
       "url": "https://github.com/WordPress/gutenberg/pull/77829",
@@ -6428,44 +6466,6 @@
           "group": "Feature",
           "name": "Client Side Media",
           "full": "[Feature] Client Side Media",
-          "color": "#fbca04",
-          "rgb": "251 202 4",
-          "text": "#8c7102",
-          "text_night": "#fbca04"
-        }
-      ],
-      "comments": 2
-    },
-    {
-      "number": 75861,
-      "title": "Editor: Fix Revisions field/button visibility on first edit in the post editor",
-      "url": "https://github.com/WordPress/gutenberg/pull/75861",
-      "state": "open",
-      "created_at": "2026-02-24T11:31:09Z",
-      "dated_at": "2026-02-24T11:31:09Z",
-      "labels": [
-        {
-          "group": "Type",
-          "name": "Bug",
-          "full": "[Type] Bug",
-          "color": "#d93f0b",
-          "rgb": "217 63 11",
-          "text": "#d93f0b",
-          "text_night": "#df5c30"
-        },
-        {
-          "group": "Package",
-          "name": "Editor",
-          "full": "[Package] Editor",
-          "color": "#ed2572",
-          "rgb": "237 37 114",
-          "text": "#da2269",
-          "text_night": "#f04688"
-        },
-        {
-          "group": "Feature",
-          "name": "History",
-          "full": "[Feature] History",
           "color": "#fbca04",
           "rgb": "251 202 4",
           "text": "#8c7102",
