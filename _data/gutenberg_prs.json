@@ -3,9 +3,9 @@
   "author": "im3dabasia",
   "search_url": "https://github.com/WordPress/gutenberg/pulls?q=is%3Apr+author%3Aim3dabasia",
   "total": 264,
-  "merged": 159,
-  "open": 34,
-  "closed": 71,
+  "merged": 160,
+  "open": 31,
+  "closed": 73,
   "types": [
     {
       "name": "Enhancement",
@@ -347,6 +347,111 @@
     }
   ],
   "prs": [
+    {
+      "number": 86411,
+      "title": "Site editor: Add a Revisions button to the Styles panel",
+      "url": "https://github.com/WordPress/gutenberg/pull/86411",
+      "state": "merged",
+      "created_at": "2026-11-06T05:58:49Z",
+      "dated_at": "2026-12-08T02:18:55Z",
+      "labels": [
+        {
+          "group": "Type",
+          "name": "Enhancement",
+          "full": "[Type] Enhancement",
+          "color": "#fef2c0",
+          "rgb": "254 242 192",
+          "text": "#78725b",
+          "text_night": "#fef2c0"
+        },
+        {
+          "group": "Feature",
+          "name": "History",
+          "full": "[Feature] History",
+          "color": "#fbca04",
+          "rgb": "251 202 4",
+          "text": "#8c7102",
+          "text_night": "#fbca04"
+        },
+        {
+          "group": "Package",
+          "name": "Edit Site",
+          "full": "[Package] Edit Site",
+          "color": "#ed2572",
+          "rgb": "237 37 114",
+          "text": "#da2269",
+          "text_night": "#f04688"
+        }
+      ],
+      "comments": 12
+    },
+    {
+      "number": 69564,
+      "title": "Global Styles: Add support for loading `CSS` from external files in `theme.json`",
+      "url": "https://github.com/WordPress/gutenberg/pull/69564",
+      "state": "closed",
+      "created_at": "2025-03-13T17:24:38Z",
+      "dated_at": "2026-12-07T20:33:35Z",
+      "labels": [
+        {
+          "group": "Type",
+          "name": "Enhancement",
+          "full": "[Type] Enhancement",
+          "color": "#fef2c0",
+          "rgb": "254 242 192",
+          "text": "#78725b",
+          "text_night": "#fef2c0"
+        }
+      ],
+      "comments": 5
+    },
+    {
+      "number": 66866,
+      "title": "Fix: Accessibility issue with links listing blocks. #(64051)",
+      "url": "https://github.com/WordPress/gutenberg/pull/66866",
+      "state": "closed",
+      "created_at": "2024-11-08T10:42:16Z",
+      "dated_at": "2026-12-07T18:31:00Z",
+      "labels": [
+        {
+          "group": "Type",
+          "name": "Enhancement",
+          "full": "[Type] Enhancement",
+          "color": "#fef2c0",
+          "rgb": "254 242 192",
+          "text": "#78725b",
+          "text_night": "#fef2c0"
+        },
+        {
+          "group": "Focus",
+          "name": "Accessibility (a11y)",
+          "full": "[Focus] Accessibility (a11y)",
+          "color": "#efde5d",
+          "rgb": "239 222 93",
+          "text": "#7b7230",
+          "text_night": "#efde5d"
+        },
+        {
+          "group": "Block",
+          "name": "Categories",
+          "full": "[Block] Categories",
+          "color": "#6767e5",
+          "rgb": "103 103 229",
+          "text": "#6767e5",
+          "text_night": "#7e7ee9"
+        },
+        {
+          "group": "Block",
+          "name": "Tag Cloud",
+          "full": "[Block] Tag Cloud",
+          "color": "#6767e5",
+          "rgb": "103 103 229",
+          "text": "#6767e5",
+          "text_night": "#7e7ee9"
+        }
+      ],
+      "comments": 36
+    },
     {
       "number": 69410,
       "title": "ESLint: Implement `ARIA` Menu Pattern Enforcement via Linting for `DropdownMenu`",
@@ -1515,44 +1620,6 @@
         }
       ],
       "comments": 16
-    },
-    {
-      "number": 86411,
-      "title": "Site editor: Add a Revisions button to the Styles panel",
-      "url": "https://github.com/WordPress/gutenberg/pull/86411",
-      "state": "open",
-      "created_at": "2026-11-06T05:58:49Z",
-      "dated_at": "2026-11-06T05:58:49Z",
-      "labels": [
-        {
-          "group": "Type",
-          "name": "Enhancement",
-          "full": "[Type] Enhancement",
-          "color": "#fef2c0",
-          "rgb": "254 242 192",
-          "text": "#78725b",
-          "text_night": "#fef2c0"
-        },
-        {
-          "group": "Feature",
-          "name": "History",
-          "full": "[Feature] History",
-          "color": "#fbca04",
-          "rgb": "251 202 4",
-          "text": "#8c7102",
-          "text_night": "#fbca04"
-        },
-        {
-          "group": "Package",
-          "name": "Edit Site",
-          "full": "[Package] Edit Site",
-          "color": "#ed2572",
-          "rgb": "237 37 114",
-          "text": "#da2269",
-          "text_night": "#f04688"
-        }
-      ],
-      "comments": 9
     },
     {
       "number": 86292,
@@ -8135,26 +8202,6 @@
       "comments": 3
     },
     {
-      "number": 69564,
-      "title": "Global Styles: Add support for loading `CSS` from external files in `theme.json`",
-      "url": "https://github.com/WordPress/gutenberg/pull/69564",
-      "state": "open",
-      "created_at": "2025-03-13T17:24:38Z",
-      "dated_at": "2025-03-13T17:24:38Z",
-      "labels": [
-        {
-          "group": "Type",
-          "name": "Enhancement",
-          "full": "[Type] Enhancement",
-          "color": "#fef2c0",
-          "rgb": "254 242 192",
-          "text": "#78725b",
-          "text_night": "#fef2c0"
-        }
-      ],
-      "comments": 4
-    },
-    {
       "number": 69546,
       "title": "BlockEditor: Resolve `MediaReplaceFlow` UI text inconsistency",
       "url": "https://github.com/WordPress/gutenberg/pull/69546",
@@ -9712,53 +9759,6 @@
         }
       ],
       "comments": 1
-    },
-    {
-      "number": 66866,
-      "title": "Fix: Accessibility issue with links listing blocks. #(64051)",
-      "url": "https://github.com/WordPress/gutenberg/pull/66866",
-      "state": "open",
-      "created_at": "2024-11-08T10:42:16Z",
-      "dated_at": "2024-11-08T10:42:16Z",
-      "labels": [
-        {
-          "group": "Type",
-          "name": "Enhancement",
-          "full": "[Type] Enhancement",
-          "color": "#fef2c0",
-          "rgb": "254 242 192",
-          "text": "#78725b",
-          "text_night": "#fef2c0"
-        },
-        {
-          "group": "Focus",
-          "name": "Accessibility (a11y)",
-          "full": "[Focus] Accessibility (a11y)",
-          "color": "#efde5d",
-          "rgb": "239 222 93",
-          "text": "#7b7230",
-          "text_night": "#efde5d"
-        },
-        {
-          "group": "Block",
-          "name": "Categories",
-          "full": "[Block] Categories",
-          "color": "#6767e5",
-          "rgb": "103 103 229",
-          "text": "#6767e5",
-          "text_night": "#7e7ee9"
-        },
-        {
-          "group": "Block",
-          "name": "Tag Cloud",
-          "full": "[Block] Tag Cloud",
-          "color": "#6767e5",
-          "rgb": "103 103 229",
-          "text": "#6767e5",
-          "text_night": "#7e7ee9"
-        }
-      ],
-      "comments": 35
     }
   ]
 }
