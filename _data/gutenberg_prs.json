@@ -2,14 +2,14 @@
   "repo": "WordPress/gutenberg",
   "author": "im3dabasia",
   "search_url": "https://github.com/WordPress/gutenberg/pulls?q=is%3Apr+author%3Aim3dabasia",
-  "total": 264,
+  "total": 266,
   "merged": 160,
-  "open": 28,
+  "open": 30,
   "closed": 76,
   "types": [
     {
       "name": "Enhancement",
-      "count": 91
+      "count": 93
     },
     {
       "name": "Code Quality",
@@ -71,7 +71,7 @@
     },
     {
       "name": "Block library",
-      "count": 38
+      "count": 40
     },
     {
       "name": "Block editor",
@@ -347,6 +347,100 @@
     }
   ],
   "prs": [
+    {
+      "number": 88688,
+      "title": "Site Logo: Move the Media panel to the Content tab",
+      "url": "https://github.com/WordPress/gutenberg/pull/88688",
+      "state": "open",
+      "created_at": "2026-12-16T11:59:37Z",
+      "dated_at": "2026-12-16T11:59:37Z",
+      "labels": [
+        {
+          "group": "Type",
+          "name": "Enhancement",
+          "full": "[Type] Enhancement",
+          "color": "#fef2c0",
+          "rgb": "254 242 192",
+          "text": "#78725b",
+          "text_night": "#fef2c0"
+        },
+        {
+          "group": "Feature",
+          "name": "Media",
+          "full": "[Feature] Media",
+          "color": "#fbca04",
+          "rgb": "251 202 4",
+          "text": "#8c7102",
+          "text_night": "#fbca04"
+        },
+        {
+          "group": "Package",
+          "name": "Block library",
+          "full": "[Package] Block library",
+          "color": "#ed2572",
+          "rgb": "237 37 114",
+          "text": "#da2269",
+          "text_night": "#f04688"
+        },
+        {
+          "group": "Block",
+          "name": "Site Logo",
+          "full": "[Block] Site Logo",
+          "color": "#6767e5",
+          "rgb": "103 103 229",
+          "text": "#6767e5",
+          "text_night": "#7e7ee9"
+        }
+      ],
+      "comments": 1
+    },
+    {
+      "number": 88686,
+      "title": "Playlist Track: Add a Media section and a setup-state toolbar option",
+      "url": "https://github.com/WordPress/gutenberg/pull/88686",
+      "state": "open",
+      "created_at": "2026-12-16T11:49:59Z",
+      "dated_at": "2026-12-16T11:49:59Z",
+      "labels": [
+        {
+          "group": "Type",
+          "name": "Enhancement",
+          "full": "[Type] Enhancement",
+          "color": "#fef2c0",
+          "rgb": "254 242 192",
+          "text": "#78725b",
+          "text_night": "#fef2c0"
+        },
+        {
+          "group": "Feature",
+          "name": "Media",
+          "full": "[Feature] Media",
+          "color": "#fbca04",
+          "rgb": "251 202 4",
+          "text": "#8c7102",
+          "text_night": "#fbca04"
+        },
+        {
+          "group": "Package",
+          "name": "Block library",
+          "full": "[Package] Block library",
+          "color": "#ed2572",
+          "rgb": "237 37 114",
+          "text": "#da2269",
+          "text_night": "#f04688"
+        },
+        {
+          "group": "Block",
+          "name": "Playlist",
+          "full": "[Block] Playlist",
+          "color": "#6767e5",
+          "rgb": "103 103 229",
+          "text": "#6767e5",
+          "text_night": "#7e7ee9"
+        }
+      ],
+      "comments": 2
+    },
     {
       "number": 69289,
       "title": "Components: Ensure Consistent Button Focus Styling Across `ItemGroup Button` and `Button`",
@@ -6376,7 +6470,7 @@
           "text_night": "#f04688"
         }
       ],
-      "comments": 5
+      "comments": 6
     },
     {
       "number": 71099,
