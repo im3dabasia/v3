@@ -2,9 +2,9 @@
   "repo": "WordPress/gutenberg",
   "author": "im3dabasia",
   "search_url": "https://github.com/WordPress/gutenberg/pulls?q=is%3Apr+author%3Aim3dabasia",
-  "total": 268,
+  "total": 269,
   "merged": 164,
-  "open": 26,
+  "open": 27,
   "closed": 78,
   "types": [
     {
@@ -17,7 +17,7 @@
     },
     {
       "name": "Bug",
-      "count": 47
+      "count": 48
     },
     {
       "name": "Developer Documentation",
@@ -91,7 +91,7 @@
     },
     {
       "name": "DataViews",
-      "count": 5
+      "count": 6
     },
     {
       "name": "Fields",
@@ -348,6 +348,35 @@
   ],
   "prs": [
     {
+      "number": 88908,
+      "title": "DataViews: Allow changing items per page in views without a sort",
+      "url": "https://github.com/WordPress/gutenberg/pull/88908",
+      "state": "open",
+      "created_at": "2026-12-21T10:36:17Z",
+      "dated_at": "2026-12-21T10:36:17Z",
+      "labels": [
+        {
+          "group": "Type",
+          "name": "Bug",
+          "full": "[Type] Bug",
+          "color": "#d93f0b",
+          "rgb": "217 63 11",
+          "text": "#d93f0b",
+          "text_night": "#df5c30"
+        },
+        {
+          "group": "Package",
+          "name": "DataViews",
+          "full": "[Package] DataViews",
+          "color": "#ed2572",
+          "rgb": "237 37 114",
+          "text": "#da2269",
+          "text_night": "#f04688"
+        }
+      ],
+      "comments": 1
+    },
+    {
       "number": 88688,
       "title": "Site Logo: Move the Media panel to the Content tab",
       "url": "https://github.com/WordPress/gutenberg/pull/88688",
@@ -600,7 +629,7 @@
           "text_night": "#7e7ee9"
         }
       ],
-      "comments": 4
+      "comments": 5
     },
     {
       "number": 88730,
@@ -5842,7 +5871,7 @@
           "text_night": "#f04688"
         }
       ],
-      "comments": 0
+      "comments": 1
     },
     {
       "number": 80501,
@@ -5987,7 +6016,7 @@
           "text_night": "#fbca04"
         }
       ],
-      "comments": 2
+      "comments": 4
     },
     {
       "number": 80347,
