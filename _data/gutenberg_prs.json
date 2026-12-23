@@ -2,22 +2,22 @@
   "repo": "WordPress/gutenberg",
   "author": "im3dabasia",
   "search_url": "https://github.com/WordPress/gutenberg/pulls?q=is%3Apr+author%3Aim3dabasia",
-  "total": 269,
+  "total": 272,
   "merged": 166,
-  "open": 25,
+  "open": 28,
   "closed": 78,
   "types": [
     {
       "name": "Enhancement",
-      "count": 94
+      "count": 95
+    },
+    {
+      "name": "Bug",
+      "count": 50
     },
     {
       "name": "Code Quality",
       "count": 50
-    },
-    {
-      "name": "Bug",
-      "count": 49
     },
     {
       "name": "Developer Documentation",
@@ -67,7 +67,7 @@
   "packages": [
     {
       "name": "Block library",
-      "count": 42
+      "count": 44
     },
     {
       "name": "Components",
@@ -79,7 +79,7 @@
     },
     {
       "name": "Editor",
-      "count": 19
+      "count": 18
     },
     {
       "name": "Edit Site",
@@ -91,11 +91,11 @@
     },
     {
       "name": "DataViews",
-      "count": 6
+      "count": 7
     },
     {
       "name": "Fields",
-      "count": 5
+      "count": 6
     },
     {
       "name": "Edit Post",
@@ -348,6 +348,129 @@
   ],
   "prs": [
     {
+      "number": 89023,
+      "title": "DataForm: Disable the combobox control when the field is disabled",
+      "url": "https://github.com/WordPress/gutenberg/pull/89023",
+      "state": "open",
+      "created_at": "2026-12-23T09:59:48Z",
+      "dated_at": "2026-12-23T09:59:48Z",
+      "labels": [
+        {
+          "group": "Type",
+          "name": "Bug",
+          "full": "[Type] Bug",
+          "color": "#d93f0b",
+          "rgb": "217 63 11",
+          "text": "#d93f0b",
+          "text_night": "#df5c30"
+        },
+        {
+          "group": "Package",
+          "name": "DataViews",
+          "full": "[Package] DataViews",
+          "color": "#ed2572",
+          "rgb": "237 37 114",
+          "text": "#da2269",
+          "text_night": "#f04688"
+        }
+      ],
+      "comments": 1
+    },
+    {
+      "number": 89021,
+      "title": "Post Featured Image: Add a Media section and a setup-state toolbar option",
+      "url": "https://github.com/WordPress/gutenberg/pull/89021",
+      "state": "open",
+      "created_at": "2026-12-23T09:31:07Z",
+      "dated_at": "2026-12-23T09:31:07Z",
+      "labels": [
+        {
+          "group": "Feature",
+          "name": "Media",
+          "full": "[Feature] Media",
+          "color": "#fbca04",
+          "rgb": "251 202 4",
+          "text": "#8c7102",
+          "text_night": "#fbca04"
+        },
+        {
+          "group": "Package",
+          "name": "Block library",
+          "full": "[Package] Block library",
+          "color": "#ed2572",
+          "rgb": "237 37 114",
+          "text": "#da2269",
+          "text_night": "#f04688"
+        },
+        {
+          "group": "Block",
+          "name": "Post Featured Image",
+          "full": "[Block] Post Featured Image",
+          "color": "#6767e5",
+          "rgb": "103 103 229",
+          "text": "#6767e5",
+          "text_night": "#7e7ee9"
+        }
+      ],
+      "comments": 1
+    },
+    {
+      "number": 88965,
+      "title": "Audio: Add a cover image",
+      "url": "https://github.com/WordPress/gutenberg/pull/88965",
+      "state": "open",
+      "created_at": "2026-12-22T12:05:57Z",
+      "dated_at": "2026-12-22T12:05:57Z",
+      "labels": [
+        {
+          "group": "Type",
+          "name": "Enhancement",
+          "full": "[Type] Enhancement",
+          "color": "#fef2c0",
+          "rgb": "254 242 192",
+          "text": "#78725b",
+          "text_night": "#fef2c0"
+        },
+        {
+          "group": null,
+          "name": "Needs Design Feedback",
+          "full": "Needs Design Feedback",
+          "color": "#0e8a16",
+          "rgb": "14 138 22",
+          "text": "#0e8a16",
+          "text_night": "#339c3a"
+        },
+        {
+          "group": "Package",
+          "name": "Block library",
+          "full": "[Package] Block library",
+          "color": "#ed2572",
+          "rgb": "237 37 114",
+          "text": "#da2269",
+          "text_night": "#f04688"
+        },
+        {
+          "group": null,
+          "name": "Needs Accessibility Feedback",
+          "full": "Needs Accessibility Feedback",
+          "color": "#ffbcbd",
+          "rgb": "255 188 189",
+          "text": "#8e6969",
+          "text_night": "#ffbcbd"
+        },
+        {
+          "group": "Block",
+          "name": "Audio",
+          "full": "[Block] Audio",
+          "color": "#6767e5",
+          "rgb": "103 103 229",
+          "text": "#6767e5",
+          "text_night": "#7e7ee9"
+        }
+      ],
+      "comments": 7
+    },
+    {
       "number": 88908,
       "title": "DataViews: Allow changing items per page in views without a sort",
       "url": "https://github.com/WordPress/gutenberg/pull/88908",
@@ -430,7 +553,7 @@
           "text_night": "#f04688"
         }
       ],
-      "comments": 3
+      "comments": 5
     },
     {
       "number": 88688,
@@ -2922,7 +3045,7 @@
     },
     {
       "number": 84938,
-      "title": "Patterns: Add the Status panel to synced patterns",
+      "title": "Patterns: Show the status of synced patterns as read-only",
       "url": "https://github.com/WordPress/gutenberg/pull/84938",
       "state": "open",
       "created_at": "2026-10-16T13:19:37Z",
@@ -2956,15 +3079,6 @@
           "text_night": "#fbca04"
         },
         {
-          "group": "Package",
-          "name": "Editor",
-          "full": "[Package] Editor",
-          "color": "#ed2572",
-          "rgb": "237 37 114",
-          "text": "#da2269",
-          "text_night": "#f04688"
-        },
-        {
           "group": "Feature",
           "name": "Patterns",
           "full": "[Feature] Patterns",
@@ -2972,9 +3086,18 @@
           "rgb": "251 202 4",
           "text": "#8c7102",
           "text_night": "#fbca04"
+        },
+        {
+          "group": "Package",
+          "name": "Fields",
+          "full": "[Package] Fields",
+          "color": "#ed2572",
+          "rgb": "237 37 114",
+          "text": "#da2269",
+          "text_night": "#f04688"
         }
       ],
-      "comments": 4
+      "comments": 7
     },
     {
       "number": 84891,
