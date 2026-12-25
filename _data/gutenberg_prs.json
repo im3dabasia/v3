@@ -2,21 +2,21 @@
   "repo": "WordPress/gutenberg",
   "author": "im3dabasia",
   "search_url": "https://github.com/WordPress/gutenberg/pulls?q=is%3Apr+author%3Aim3dabasia",
-  "total": 272,
-  "merged": 166,
-  "open": 28,
+  "total": 276,
+  "merged": 172,
+  "open": 26,
   "closed": 78,
   "types": [
     {
       "name": "Enhancement",
-      "count": 96
-    },
-    {
-      "name": "Bug",
-      "count": 50
+      "count": 97
     },
     {
       "name": "Code Quality",
+      "count": 51
+    },
+    {
+      "name": "Bug",
       "count": 50
     },
     {
@@ -44,6 +44,10 @@
       "count": 4
     },
     {
+      "name": "Copy",
+      "count": 3
+    },
+    {
       "name": "Regression",
       "count": 3
     },
@@ -56,10 +60,6 @@
       "count": 2
     },
     {
-      "name": "Copy",
-      "count": 1
-    },
-    {
       "name": "New API",
       "count": 1
     }
@@ -67,7 +67,7 @@
   "packages": [
     {
       "name": "Block library",
-      "count": 44
+      "count": 47
     },
     {
       "name": "Components",
@@ -79,15 +79,15 @@
     },
     {
       "name": "Editor",
-      "count": 18
+      "count": 20
     },
     {
       "name": "Edit Site",
-      "count": 9
+      "count": 11
     },
     {
       "name": "Core data",
-      "count": 7
+      "count": 8
     },
     {
       "name": "DataViews",
@@ -95,7 +95,7 @@
     },
     {
       "name": "Fields",
-      "count": 6
+      "count": 7
     },
     {
       "name": "Edit Post",
@@ -348,41 +348,256 @@
   ],
   "prs": [
     {
-      "number": 89023,
-      "title": "DataForm: Disable the combobox control when the field is disabled",
-      "url": "https://github.com/WordPress/gutenberg/pull/89023",
+      "number": 89091,
+      "title": "Navigation: Share the menu label helper with the site editor",
+      "url": "https://github.com/WordPress/gutenberg/pull/89091",
       "state": "open",
-      "created_at": "2026-12-23T09:59:48Z",
-      "dated_at": "2026-12-23T09:59:48Z",
+      "created_at": "2026-12-25T10:34:29Z",
+      "dated_at": "2026-12-25T10:34:29Z",
       "labels": [
         {
           "group": "Type",
-          "name": "Bug",
-          "full": "[Type] Bug",
-          "color": "#d93f0b",
-          "rgb": "217 63 11",
-          "text": "#d93f0b",
-          "text_night": "#df5c30"
+          "name": "Code Quality",
+          "full": "[Type] Code Quality",
+          "color": "#e5e04b",
+          "rgb": "229 224 75",
+          "text": "#767326",
+          "text_night": "#e5e04b"
         },
         {
           "group": "Package",
-          "name": "DataViews",
-          "full": "[Package] DataViews",
+          "name": "Block library",
+          "full": "[Package] Block library",
+          "color": "#ed2572",
+          "rgb": "237 37 114",
+          "text": "#da2269",
+          "text_night": "#f04688"
+        },
+        {
+          "group": "Block",
+          "name": "Navigation",
+          "full": "[Block] Navigation",
+          "color": "#6767e5",
+          "rgb": "103 103 229",
+          "text": "#6767e5",
+          "text_night": "#7e7ee9"
+        },
+        {
+          "group": "Package",
+          "name": "Edit Site",
+          "full": "[Package] Edit Site",
           "color": "#ed2572",
           "rgb": "237 37 114",
           "text": "#da2269",
           "text_night": "#f04688"
         }
       ],
-      "comments": 4
+      "comments": 2
+    },
+    {
+      "number": 89084,
+      "title": "Blocks: Use title case for Template Part and Playlist Track titles",
+      "url": "https://github.com/WordPress/gutenberg/pull/89084",
+      "state": "merged",
+      "created_at": "2026-12-25T08:18:38Z",
+      "dated_at": "2026-12-25T10:04:14Z",
+      "labels": [
+        {
+          "group": "Type",
+          "name": "Copy",
+          "full": "[Type] Copy",
+          "color": "#e868f9",
+          "rgb": "232 104 249",
+          "text": "#a64bb2",
+          "text_night": "#e868f9"
+        },
+        {
+          "group": "Package",
+          "name": "Block library",
+          "full": "[Package] Block library",
+          "color": "#ed2572",
+          "rgb": "237 37 114",
+          "text": "#da2269",
+          "text_night": "#f04688"
+        },
+        {
+          "group": "Block",
+          "name": "Template Part",
+          "full": "[Block] Template Part",
+          "color": "#6767e5",
+          "rgb": "103 103 229",
+          "text": "#6767e5",
+          "text_night": "#7e7ee9"
+        },
+        {
+          "group": "Block",
+          "name": "Playlist",
+          "full": "[Block] Playlist",
+          "color": "#6767e5",
+          "rgb": "103 103 229",
+          "text": "#6767e5",
+          "text_night": "#7e7ee9"
+        }
+      ],
+      "comments": 2
+    },
+    {
+      "number": 89080,
+      "title": "Template Part: Use sentence case for template part UI strings",
+      "url": "https://github.com/WordPress/gutenberg/pull/89080",
+      "state": "merged",
+      "created_at": "2026-12-25T06:28:51Z",
+      "dated_at": "2026-12-25T06:49:53Z",
+      "labels": [
+        {
+          "group": "Type",
+          "name": "Copy",
+          "full": "[Type] Copy",
+          "color": "#e868f9",
+          "rgb": "232 104 249",
+          "text": "#a64bb2",
+          "text_night": "#e868f9"
+        },
+        {
+          "group": "Package",
+          "name": "Core data",
+          "full": "[Package] Core data",
+          "color": "#ed2572",
+          "rgb": "237 37 114",
+          "text": "#da2269",
+          "text_night": "#f04688"
+        },
+        {
+          "group": "Package",
+          "name": "Editor",
+          "full": "[Package] Editor",
+          "color": "#ed2572",
+          "rgb": "237 37 114",
+          "text": "#da2269",
+          "text_night": "#f04688"
+        },
+        {
+          "group": "Package",
+          "name": "Block library",
+          "full": "[Package] Block library",
+          "color": "#ed2572",
+          "rgb": "237 37 114",
+          "text": "#da2269",
+          "text_night": "#f04688"
+        },
+        {
+          "group": "Block",
+          "name": "Template Part",
+          "full": "[Block] Template Part",
+          "color": "#6767e5",
+          "rgb": "103 103 229",
+          "text": "#6767e5",
+          "text_night": "#7e7ee9"
+        },
+        {
+          "group": "Package",
+          "name": "Edit Site",
+          "full": "[Package] Edit Site",
+          "color": "#ed2572",
+          "rgb": "237 37 114",
+          "text": "#da2269",
+          "text_night": "#f04688"
+        }
+      ],
+      "comments": 5
+    },
+    {
+      "number": 84938,
+      "title": "Patterns: Show the status of synced patterns as read-only",
+      "url": "https://github.com/WordPress/gutenberg/pull/84938",
+      "state": "merged",
+      "created_at": "2026-10-16T13:19:37Z",
+      "dated_at": "2026-12-25T05:58:42Z",
+      "labels": [
+        {
+          "group": "Type",
+          "name": "Enhancement",
+          "full": "[Type] Enhancement",
+          "color": "#fef2c0",
+          "rgb": "254 242 192",
+          "text": "#78725b",
+          "text_night": "#fef2c0"
+        },
+        {
+          "group": null,
+          "name": "Needs Design Feedback",
+          "full": "Needs Design Feedback",
+          "color": "#0e8a16",
+          "rgb": "14 138 22",
+          "text": "#0e8a16",
+          "text_night": "#339c3a"
+        },
+        {
+          "group": "Feature",
+          "name": "Synced Patterns",
+          "full": "[Feature] Synced Patterns",
+          "color": "#fbca04",
+          "rgb": "251 202 4",
+          "text": "#8c7102",
+          "text_night": "#fbca04"
+        },
+        {
+          "group": "Feature",
+          "name": "Patterns",
+          "full": "[Feature] Patterns",
+          "color": "#fbca04",
+          "rgb": "251 202 4",
+          "text": "#8c7102",
+          "text_night": "#fbca04"
+        },
+        {
+          "group": "Package",
+          "name": "Fields",
+          "full": "[Package] Fields",
+          "color": "#ed2572",
+          "rgb": "237 37 114",
+          "text": "#da2269",
+          "text_night": "#f04688"
+        }
+      ],
+      "comments": 11
+    },
+    {
+      "number": 89075,
+      "title": "Post Sidebar: Match the featured image button label to the block",
+      "url": "https://github.com/WordPress/gutenberg/pull/89075",
+      "state": "merged",
+      "created_at": "2026-12-25T04:55:34Z",
+      "dated_at": "2026-12-25T05:24:27Z",
+      "labels": [
+        {
+          "group": "Type",
+          "name": "Enhancement",
+          "full": "[Type] Enhancement",
+          "color": "#fef2c0",
+          "rgb": "254 242 192",
+          "text": "#78725b",
+          "text_night": "#fef2c0"
+        },
+        {
+          "group": "Package",
+          "name": "Editor",
+          "full": "[Package] Editor",
+          "color": "#ed2572",
+          "rgb": "237 37 114",
+          "text": "#da2269",
+          "text_night": "#f04688"
+        }
+      ],
+      "comments": 1
     },
     {
       "number": 89021,
       "title": "Post Featured Image: Add a Media section and a setup-state toolbar option",
       "url": "https://github.com/WordPress/gutenberg/pull/89021",
-      "state": "open",
+      "state": "merged",
       "created_at": "2026-12-23T09:31:07Z",
-      "dated_at": "2026-12-23T09:31:07Z",
+      "dated_at": "2026-12-25T04:59:57Z",
       "labels": [
         {
           "group": "Type",
@@ -421,7 +636,92 @@
           "text_night": "#7e7ee9"
         }
       ],
-      "comments": 1
+      "comments": 2
+    },
+    {
+      "number": 88735,
+      "title": "Media blocks: Keep focus on the media controls when media is added or…",
+      "url": "https://github.com/WordPress/gutenberg/pull/88735",
+      "state": "merged",
+      "created_at": "2026-12-17T14:01:53Z",
+      "dated_at": "2026-12-25T04:36:18Z",
+      "labels": [
+        {
+          "group": "Type",
+          "name": "Bug",
+          "full": "[Type] Bug",
+          "color": "#d93f0b",
+          "rgb": "217 63 11",
+          "text": "#d93f0b",
+          "text_night": "#df5c30"
+        },
+        {
+          "group": "Package",
+          "name": "Block library",
+          "full": "[Package] Block library",
+          "color": "#ed2572",
+          "rgb": "237 37 114",
+          "text": "#da2269",
+          "text_night": "#f04688"
+        },
+        {
+          "group": "Block",
+          "name": "Video",
+          "full": "[Block] Video",
+          "color": "#6767e5",
+          "rgb": "103 103 229",
+          "text": "#6767e5",
+          "text_night": "#7e7ee9"
+        },
+        {
+          "group": "Block",
+          "name": "File",
+          "full": "[Block] File",
+          "color": "#6767e5",
+          "rgb": "103 103 229",
+          "text": "#6767e5",
+          "text_night": "#7e7ee9"
+        },
+        {
+          "group": "Block",
+          "name": "Media & Text",
+          "full": "[Block] Media & Text",
+          "color": "#6767e5",
+          "rgb": "103 103 229",
+          "text": "#6767e5",
+          "text_night": "#7e7ee9"
+        }
+      ],
+      "comments": 5
+    },
+    {
+      "number": 89023,
+      "title": "DataForm: Disable the combobox control when the field is disabled",
+      "url": "https://github.com/WordPress/gutenberg/pull/89023",
+      "state": "open",
+      "created_at": "2026-12-23T09:59:48Z",
+      "dated_at": "2026-12-23T09:59:48Z",
+      "labels": [
+        {
+          "group": "Type",
+          "name": "Bug",
+          "full": "[Type] Bug",
+          "color": "#d93f0b",
+          "rgb": "217 63 11",
+          "text": "#d93f0b",
+          "text_night": "#df5c30"
+        },
+        {
+          "group": "Package",
+          "name": "DataViews",
+          "full": "[Package] DataViews",
+          "color": "#ed2572",
+          "rgb": "237 37 114",
+          "text": "#da2269",
+          "text_night": "#f04688"
+        }
+      ],
+      "comments": 4
     },
     {
       "number": 88965,
@@ -762,62 +1062,6 @@
         }
       ],
       "comments": 6
-    },
-    {
-      "number": 88735,
-      "title": "Media blocks: Keep focus on the media controls when media is added or…",
-      "url": "https://github.com/WordPress/gutenberg/pull/88735",
-      "state": "open",
-      "created_at": "2026-12-17T14:01:53Z",
-      "dated_at": "2026-12-17T14:01:53Z",
-      "labels": [
-        {
-          "group": "Type",
-          "name": "Bug",
-          "full": "[Type] Bug",
-          "color": "#d93f0b",
-          "rgb": "217 63 11",
-          "text": "#d93f0b",
-          "text_night": "#df5c30"
-        },
-        {
-          "group": "Package",
-          "name": "Block library",
-          "full": "[Package] Block library",
-          "color": "#ed2572",
-          "rgb": "237 37 114",
-          "text": "#da2269",
-          "text_night": "#f04688"
-        },
-        {
-          "group": "Block",
-          "name": "Video",
-          "full": "[Block] Video",
-          "color": "#6767e5",
-          "rgb": "103 103 229",
-          "text": "#6767e5",
-          "text_night": "#7e7ee9"
-        },
-        {
-          "group": "Block",
-          "name": "File",
-          "full": "[Block] File",
-          "color": "#6767e5",
-          "rgb": "103 103 229",
-          "text": "#6767e5",
-          "text_night": "#7e7ee9"
-        },
-        {
-          "group": "Block",
-          "name": "Media & Text",
-          "full": "[Block] Media & Text",
-          "color": "#6767e5",
-          "rgb": "103 103 229",
-          "text": "#6767e5",
-          "text_night": "#7e7ee9"
-        }
-      ],
-      "comments": 5
     },
     {
       "number": 88730,
@@ -2147,6 +2391,15 @@
           "rgb": "251 202 4",
           "text": "#8c7102",
           "text_night": "#fbca04"
+        },
+        {
+          "group": "Package",
+          "name": "Fields",
+          "full": "[Package] Fields",
+          "color": "#ed2572",
+          "rgb": "237 37 114",
+          "text": "#da2269",
+          "text_night": "#f04688"
         }
       ],
       "comments": 1
@@ -3053,62 +3306,6 @@
       "comments": 10
     },
     {
-      "number": 84938,
-      "title": "Patterns: Show the status of synced patterns as read-only",
-      "url": "https://github.com/WordPress/gutenberg/pull/84938",
-      "state": "open",
-      "created_at": "2026-10-16T13:19:37Z",
-      "dated_at": "2026-10-16T13:19:37Z",
-      "labels": [
-        {
-          "group": "Type",
-          "name": "Enhancement",
-          "full": "[Type] Enhancement",
-          "color": "#fef2c0",
-          "rgb": "254 242 192",
-          "text": "#78725b",
-          "text_night": "#fef2c0"
-        },
-        {
-          "group": null,
-          "name": "Needs Design Feedback",
-          "full": "Needs Design Feedback",
-          "color": "#0e8a16",
-          "rgb": "14 138 22",
-          "text": "#0e8a16",
-          "text_night": "#339c3a"
-        },
-        {
-          "group": "Feature",
-          "name": "Synced Patterns",
-          "full": "[Feature] Synced Patterns",
-          "color": "#fbca04",
-          "rgb": "251 202 4",
-          "text": "#8c7102",
-          "text_night": "#fbca04"
-        },
-        {
-          "group": "Feature",
-          "name": "Patterns",
-          "full": "[Feature] Patterns",
-          "color": "#fbca04",
-          "rgb": "251 202 4",
-          "text": "#8c7102",
-          "text_night": "#fbca04"
-        },
-        {
-          "group": "Package",
-          "name": "Fields",
-          "full": "[Package] Fields",
-          "color": "#ed2572",
-          "rgb": "237 37 114",
-          "text": "#da2269",
-          "text_night": "#f04688"
-        }
-      ],
-      "comments": 11
-    },
-    {
       "number": 84891,
       "title": "Button: Allow custom CSS classes on the link",
       "url": "https://github.com/WordPress/gutenberg/pull/84891",
@@ -3598,7 +3795,7 @@
           "text_night": "#f04688"
         }
       ],
-      "comments": 12
+      "comments": 13
     },
     {
       "number": 69773,
@@ -6137,7 +6334,7 @@
           "text_night": "#fbca04"
         }
       ],
-      "comments": 0
+      "comments": 2
     },
     {
       "number": 80731,
@@ -6331,7 +6528,7 @@
           "text_night": "#29ed9a"
         }
       ],
-      "comments": 2
+      "comments": 4
     },
     {
       "number": 79886,
