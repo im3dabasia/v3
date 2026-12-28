@@ -2,22 +2,22 @@
   "repo": "WordPress/gutenberg",
   "author": "im3dabasia",
   "search_url": "https://github.com/WordPress/gutenberg/pulls?q=is%3Apr+author%3Aim3dabasia",
-  "total": 276,
+  "total": 277,
   "merged": 173,
   "open": 25,
-  "closed": 78,
+  "closed": 79,
   "types": [
     {
       "name": "Enhancement",
       "count": 97
     },
     {
-      "name": "Code Quality",
+      "name": "Bug",
       "count": 51
     },
     {
-      "name": "Bug",
-      "count": 50
+      "name": "Code Quality",
+      "count": 51
     },
     {
       "name": "Developer Documentation",
@@ -75,7 +75,7 @@
     },
     {
       "name": "Block editor",
-      "count": 25
+      "count": 26
     },
     {
       "name": "Editor",
@@ -348,41 +348,50 @@
   ],
   "prs": [
     {
-      "number": 80117,
-      "title": "Fix: Add schema warnings in values which are unitless in theme.json",
-      "url": "https://github.com/WordPress/gutenberg/pull/80117",
-      "state": "merged",
-      "created_at": "2026-07-10T15:33:49Z",
-      "dated_at": "2026-12-25T14:18:08Z",
+      "number": 89130,
+      "title": "Block Toolbar: Hide tooltips that repeat visible text labels",
+      "url": "https://github.com/WordPress/gutenberg/pull/89130",
+      "state": "open",
+      "created_at": "2026-12-28T10:51:07Z",
+      "dated_at": "2026-12-28T10:51:07Z",
       "labels": [
         {
           "group": "Type",
-          "name": "Enhancement",
-          "full": "[Type] Enhancement",
-          "color": "#fef2c0",
-          "rgb": "254 242 192",
-          "text": "#78725b",
-          "text_night": "#fef2c0"
+          "name": "Bug",
+          "full": "[Type] Bug",
+          "color": "#d93f0b",
+          "rgb": "217 63 11",
+          "text": "#d93f0b",
+          "text_night": "#df5c30"
         },
         {
-          "group": null,
-          "name": "Developer Experience",
-          "full": "Developer Experience",
-          "color": "#29ed9a",
-          "rgb": "41 237 154",
-          "text": "#178456",
-          "text_night": "#29ed9a"
+          "group": "Focus",
+          "name": "Accessibility (a11y)",
+          "full": "[Focus] Accessibility (a11y)",
+          "color": "#efde5d",
+          "rgb": "239 222 93",
+          "text": "#7b7230",
+          "text_night": "#efde5d"
+        },
+        {
+          "group": "Package",
+          "name": "Block editor",
+          "full": "[Package] Block editor",
+          "color": "#ed2572",
+          "rgb": "237 37 114",
+          "text": "#da2269",
+          "text_night": "#f04688"
         }
       ],
-      "comments": 4
+      "comments": 1
     },
     {
       "number": 89091,
       "title": "Navigation: Share the menu label helper with the site editor",
       "url": "https://github.com/WordPress/gutenberg/pull/89091",
-      "state": "open",
+      "state": "closed",
       "created_at": "2026-12-25T10:34:29Z",
-      "dated_at": "2026-12-25T10:34:29Z",
+      "dated_at": "2026-12-28T05:20:19Z",
       "labels": [
         {
           "group": "Type",
@@ -419,6 +428,35 @@
           "rgb": "237 37 114",
           "text": "#da2269",
           "text_night": "#f04688"
+        }
+      ],
+      "comments": 5
+    },
+    {
+      "number": 80117,
+      "title": "Fix: Add schema warnings in values which are unitless in theme.json",
+      "url": "https://github.com/WordPress/gutenberg/pull/80117",
+      "state": "merged",
+      "created_at": "2026-07-10T15:33:49Z",
+      "dated_at": "2026-12-25T14:18:08Z",
+      "labels": [
+        {
+          "group": "Type",
+          "name": "Enhancement",
+          "full": "[Type] Enhancement",
+          "color": "#fef2c0",
+          "rgb": "254 242 192",
+          "text": "#78725b",
+          "text_night": "#fef2c0"
+        },
+        {
+          "group": null,
+          "name": "Developer Experience",
+          "full": "Developer Experience",
+          "color": "#29ed9a",
+          "rgb": "41 237 154",
+          "text": "#178456",
+          "text_night": "#29ed9a"
         }
       ],
       "comments": 4
