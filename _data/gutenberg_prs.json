@@ -2,18 +2,18 @@
   "repo": "WordPress/gutenberg",
   "author": "im3dabasia",
   "search_url": "https://github.com/WordPress/gutenberg/pulls?q=is%3Apr+author%3Aim3dabasia",
-  "total": 279,
-  "merged": 173,
-  "open": 27,
+  "total": 281,
+  "merged": 174,
+  "open": 28,
   "closed": 79,
   "types": [
     {
       "name": "Enhancement",
-      "count": 99
+      "count": 100
     },
     {
       "name": "Bug",
-      "count": 51
+      "count": 52
     },
     {
       "name": "Code Quality",
@@ -75,7 +75,7 @@
     },
     {
       "name": "Block editor",
-      "count": 26
+      "count": 27
     },
     {
       "name": "Editor",
@@ -348,12 +348,68 @@
   ],
   "prs": [
     {
+      "number": 89196,
+      "title": "Grid: Label cell appenders with their row and column",
+      "url": "https://github.com/WordPress/gutenberg/pull/89196",
+      "state": "open",
+      "created_at": "2026-12-30T10:06:43Z",
+      "dated_at": "2026-12-30T10:06:43Z",
+      "labels": [
+        {
+          "group": "Type",
+          "name": "Enhancement",
+          "full": "[Type] Enhancement",
+          "color": "#fef2c0",
+          "rgb": "254 242 192",
+          "text": "#78725b",
+          "text_night": "#fef2c0"
+        },
+        {
+          "group": "Focus",
+          "name": "Accessibility (a11y)",
+          "full": "[Focus] Accessibility (a11y)",
+          "color": "#efde5d",
+          "rgb": "239 222 93",
+          "text": "#7b7230",
+          "text_night": "#efde5d"
+        },
+        {
+          "group": null,
+          "name": "Needs Accessibility Feedback",
+          "full": "Needs Accessibility Feedback",
+          "color": "#ffbcbd",
+          "rgb": "255 188 189",
+          "text": "#8e6969",
+          "text_night": "#ffbcbd"
+        },
+        {
+          "group": "Package",
+          "name": "Block editor",
+          "full": "[Package] Block editor",
+          "color": "#ed2572",
+          "rgb": "237 37 114",
+          "text": "#da2269",
+          "text_night": "#f04688"
+        },
+        {
+          "group": "Feature",
+          "name": "Layout",
+          "full": "[Feature] Layout",
+          "color": "#fbca04",
+          "rgb": "251 202 4",
+          "text": "#8c7102",
+          "text_night": "#fbca04"
+        }
+      ],
+      "comments": 1
+    },
+    {
       "number": 89167,
       "title": "Theme JSON schema: Require name and slug for font size and font family presets",
       "url": "https://github.com/WordPress/gutenberg/pull/89167",
-      "state": "open",
+      "state": "merged",
       "created_at": "2026-12-29T09:54:16Z",
-      "dated_at": "2026-12-29T09:54:16Z",
+      "dated_at": "2026-12-30T09:48:19Z",
       "labels": [
         {
           "group": "Type",
@@ -381,6 +437,35 @@
           "rgb": "41 237 154",
           "text": "#178456",
           "text_night": "#29ed9a"
+        }
+      ],
+      "comments": 3
+    },
+    {
+      "number": 89192,
+      "title": "Global Styles Engine: Prevent editor crash when a preset has no slug",
+      "url": "https://github.com/WordPress/gutenberg/pull/89192",
+      "state": "open",
+      "created_at": "2026-12-30T08:48:47Z",
+      "dated_at": "2026-12-30T08:48:47Z",
+      "labels": [
+        {
+          "group": "Type",
+          "name": "Bug",
+          "full": "[Type] Bug",
+          "color": "#d93f0b",
+          "rgb": "217 63 11",
+          "text": "#d93f0b",
+          "text_night": "#df5c30"
+        },
+        {
+          "group": null,
+          "name": "Global Styles",
+          "full": "Global Styles",
+          "color": "#2100b7",
+          "rgb": "33 0 183",
+          "text": "#2100b7",
+          "text_night": "#8d7cda"
         }
       ],
       "comments": 1
@@ -6439,7 +6524,7 @@
           "text_night": "#fbca04"
         }
       ],
-      "comments": 8
+      "comments": 9
     },
     {
       "number": 80821,
