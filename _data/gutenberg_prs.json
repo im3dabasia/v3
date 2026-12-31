@@ -2,8 +2,8 @@
   "repo": "WordPress/gutenberg",
   "author": "im3dabasia",
   "search_url": "https://github.com/WordPress/gutenberg/pulls?q=is%3Apr+author%3Aim3dabasia",
-  "total": 281,
-  "merged": 174,
+  "total": 283,
+  "merged": 176,
   "open": 28,
   "closed": 79,
   "types": [
@@ -13,11 +13,11 @@
     },
     {
       "name": "Bug",
-      "count": 52
+      "count": 53
     },
     {
       "name": "Code Quality",
-      "count": 51
+      "count": 52
     },
     {
       "name": "Developer Documentation",
@@ -75,7 +75,7 @@
     },
     {
       "name": "Block editor",
-      "count": 27
+      "count": 28
     },
     {
       "name": "Editor",
@@ -348,6 +348,140 @@
   ],
   "prs": [
     {
+      "number": 89221,
+      "title": "Block Editor: Hide tooltips that repeat visible text labels on block controls",
+      "url": "https://github.com/WordPress/gutenberg/pull/89221",
+      "state": "open",
+      "created_at": "2026-12-31T09:03:15Z",
+      "dated_at": "2026-12-31T09:03:15Z",
+      "labels": [
+        {
+          "group": "Type",
+          "name": "Bug",
+          "full": "[Type] Bug",
+          "color": "#d93f0b",
+          "rgb": "217 63 11",
+          "text": "#d93f0b",
+          "text_night": "#df5c30"
+        },
+        {
+          "group": "Focus",
+          "name": "Accessibility (a11y)",
+          "full": "[Focus] Accessibility (a11y)",
+          "color": "#efde5d",
+          "rgb": "239 222 93",
+          "text": "#7b7230",
+          "text_night": "#efde5d"
+        },
+        {
+          "group": "Package",
+          "name": "Block editor",
+          "full": "[Package] Block editor",
+          "color": "#ed2572",
+          "rgb": "237 37 114",
+          "text": "#da2269",
+          "text_night": "#f04688"
+        }
+      ],
+      "comments": 1
+    },
+    {
+      "number": 89217,
+      "title": "Global Styles Engine: Remove the client-side preset slug checks",
+      "url": "https://github.com/WordPress/gutenberg/pull/89217",
+      "state": "open",
+      "created_at": "2026-12-31T06:45:27Z",
+      "dated_at": "2026-12-31T06:45:27Z",
+      "labels": [
+        {
+          "group": "Type",
+          "name": "Code Quality",
+          "full": "[Type] Code Quality",
+          "color": "#e5e04b",
+          "rgb": "229 224 75",
+          "text": "#767326",
+          "text_night": "#e5e04b"
+        },
+        {
+          "group": null,
+          "name": "Global Styles",
+          "full": "Global Styles",
+          "color": "#2100b7",
+          "rgb": "33 0 183",
+          "text": "#2100b7",
+          "text_night": "#8d7cda"
+        }
+      ],
+      "comments": 1
+    },
+    {
+      "number": 85185,
+      "title": "Global Styles: Keep custom presets when applying a style variation",
+      "url": "https://github.com/WordPress/gutenberg/pull/85185",
+      "state": "merged",
+      "created_at": "2026-10-20T11:31:21Z",
+      "dated_at": "2026-12-31T03:05:14Z",
+      "labels": [
+        {
+          "group": "Type",
+          "name": "Bug",
+          "full": "[Type] Bug",
+          "color": "#d93f0b",
+          "rgb": "217 63 11",
+          "text": "#d93f0b",
+          "text_night": "#df5c30"
+        },
+        {
+          "group": "Feature",
+          "name": "Colors",
+          "full": "[Feature] Colors",
+          "color": "#fbca04",
+          "rgb": "251 202 4",
+          "text": "#8c7102",
+          "text_night": "#fbca04"
+        }
+      ],
+      "comments": 5
+    },
+    {
+      "number": 81075,
+      "title": "Global Styles: Prevent editor crashes when a font family preset is missing a slug or name",
+      "url": "https://github.com/WordPress/gutenberg/pull/81075",
+      "state": "merged",
+      "created_at": "2026-08-03T11:49:59Z",
+      "dated_at": "2026-12-30T13:45:24Z",
+      "labels": [
+        {
+          "group": "Type",
+          "name": "Bug",
+          "full": "[Type] Bug",
+          "color": "#d93f0b",
+          "rgb": "217 63 11",
+          "text": "#d93f0b",
+          "text_night": "#df5c30"
+        },
+        {
+          "group": null,
+          "name": "Global Styles",
+          "full": "Global Styles",
+          "color": "#2100b7",
+          "rgb": "33 0 183",
+          "text": "#2100b7",
+          "text_night": "#8d7cda"
+        },
+        {
+          "group": "Feature",
+          "name": "Font Library",
+          "full": "[Feature] Font Library",
+          "color": "#fbca04",
+          "rgb": "251 202 4",
+          "text": "#8c7102",
+          "text_night": "#fbca04"
+        }
+      ],
+      "comments": 11
+    },
+    {
       "number": 89196,
       "title": "Grid: Label cell appenders with their row and column",
       "url": "https://github.com/WordPress/gutenberg/pull/89196",
@@ -443,7 +577,7 @@
     },
     {
       "number": 89192,
-      "title": "Global Styles Engine: Prevent editor crash when a preset has no slug",
+      "title": "Theme JSON: Remove presets without a slug and turn numeric slugs into strings",
       "url": "https://github.com/WordPress/gutenberg/pull/89192",
       "state": "open",
       "created_at": "2026-12-30T08:48:47Z",
@@ -468,7 +602,7 @@
           "text_night": "#8d7cda"
         }
       ],
-      "comments": 1
+      "comments": 4
     },
     {
       "number": 89135,
@@ -535,7 +669,7 @@
           "text_night": "#f04688"
         }
       ],
-      "comments": 1
+      "comments": 3
     },
     {
       "number": 89091,
@@ -3387,35 +3521,6 @@
         }
       ],
       "comments": 3
-    },
-    {
-      "number": 85185,
-      "title": "Global Styles: Keep custom presets when applying a style variation",
-      "url": "https://github.com/WordPress/gutenberg/pull/85185",
-      "state": "open",
-      "created_at": "2026-10-20T11:31:21Z",
-      "dated_at": "2026-10-20T11:31:21Z",
-      "labels": [
-        {
-          "group": "Type",
-          "name": "Bug",
-          "full": "[Type] Bug",
-          "color": "#d93f0b",
-          "rgb": "217 63 11",
-          "text": "#d93f0b",
-          "text_night": "#df5c30"
-        },
-        {
-          "group": "Feature",
-          "name": "Colors",
-          "full": "[Feature] Colors",
-          "color": "#fbca04",
-          "rgb": "251 202 4",
-          "text": "#8c7102",
-          "text_night": "#fbca04"
-        }
-      ],
-      "comments": 4
     },
     {
       "number": 69264,
@@ -6489,44 +6594,6 @@
       "comments": 1
     },
     {
-      "number": 81075,
-      "title": "Global Styles: Prevent editor crashes when a font family preset is missing a slug or name",
-      "url": "https://github.com/WordPress/gutenberg/pull/81075",
-      "state": "open",
-      "created_at": "2026-08-03T11:49:59Z",
-      "dated_at": "2026-08-03T11:49:59Z",
-      "labels": [
-        {
-          "group": "Type",
-          "name": "Bug",
-          "full": "[Type] Bug",
-          "color": "#d93f0b",
-          "rgb": "217 63 11",
-          "text": "#d93f0b",
-          "text_night": "#df5c30"
-        },
-        {
-          "group": null,
-          "name": "Global Styles",
-          "full": "Global Styles",
-          "color": "#2100b7",
-          "rgb": "33 0 183",
-          "text": "#2100b7",
-          "text_night": "#8d7cda"
-        },
-        {
-          "group": "Feature",
-          "name": "Font Library",
-          "full": "[Feature] Font Library",
-          "color": "#fbca04",
-          "rgb": "251 202 4",
-          "text": "#8c7102",
-          "text_night": "#fbca04"
-        }
-      ],
-      "comments": 9
-    },
-    {
       "number": 80821,
       "title": "Templates: Register post-type and taxonomy hierarchy templates as reserved types",
       "url": "https://github.com/WordPress/gutenberg/pull/80821",
@@ -6789,7 +6856,7 @@
     },
     {
       "number": 79547,
-      "title": "feat: Update validation for title and content in the dashboard widget",
+      "title": "Quick Draft: Allow saving with only a title or content",
       "url": "https://github.com/WordPress/gutenberg/pull/79547",
       "state": "open",
       "created_at": "2026-06-25T13:57:44Z",
